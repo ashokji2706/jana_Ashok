@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paper-free Exam Seating Workflow – Download</title>
+<style>
+  :root {
+    --bg: #eaf4f2; --card: #ffffff; --ink: #0b2b2b; --muted: #3f5f5d;
+    --brand: #0f766e; --accent: #f59e0b; --btn-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b2b2b; --card: #0f4c4a; --ink: #ffffff; --muted: #b7d9d5;
+      --brand: #2dd4bf; --accent: #f59e0b; --btn-ink: #0b2b2b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    padding: max(20px, env(safe-area-inset-top)) 20px max(20px, env(safe-area-inset-bottom));
+    min-height: 100vh;
+  }
+  main {
+    width: 100%; max-width: 460px; background: var(--card);
+    border-radius: 20px; padding: 28px 24px 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15); text-align: center;
+  }
+  .icon {
+    width: 72px; height: 72px; margin: 0 auto 16px; border-radius: 50%;
+    background: var(--brand); display: flex; align-items: center; justify-content: center;
+  }
+  .icon svg { width: 36px; height: 36px; fill: var(--btn-ink); }
+  .college { font-size: 14px; color: var(--muted); margin: 0 0 6px; letter-spacing: .3px; }
+  h1 { font-family: Cambria, Georgia, serif; font-size: 26px; line-height: 1.25; margin: 0 0 10px; }
+  p.desc { font-size: 16px; line-height: 1.5; color: var(--muted); margin: 0 0 22px; }
+  a.btn {
+    display: block; width: 100%; padding: 16px 18px; border-radius: 12px;
+    background: var(--brand); color: var(--btn-ink); text-decoration: none;
+    font-size: 18px; font-weight: 700;
+  }
+  a.btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .meta { margin-top: 14px; font-size: 14px; color: var(--muted); }
+  .hint { margin-top: 18px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+</style>
+</head>
+<body>
+<main>
+  <div class="icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM12 3v10.2l3.6-3.6L17 11l-5 5-5-5 1.4-1.4L11 13.2V3h1z"/></svg>
+  </div>
+  <p class="college">Hindu College, Pattabiram</p>
+  <h1>Paper-free Exam Seating Workflow</h1>
+  <p class="desc">Tap the button to download the PowerPoint presentation.</p>
+  <a class="btn" href="Paper-free_Exam_Seating_Workflow.pptx" download="Paper-free_Exam_Seating_Workflow.pptx">Download PPT</a>
+  <div class="meta">PowerPoint file (.pptx) &middot; 10 slides</div>
+  <div class="hint">If the file does not open, install PowerPoint, Google Slides or WPS Office, or open it from your Downloads folder.</div>
+</main>
+</body>
+</html>
